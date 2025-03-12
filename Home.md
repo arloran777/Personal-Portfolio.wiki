@@ -12,5 +12,5 @@ Here you will find some samples of my writing projects, such as style guides, us
 | Greyson Chance | White Roses | Portraits |
 | Lorde | Supercut | Melodrama |
 
-
+### Main Goal
 I will strive to become a good Technical Writer.
